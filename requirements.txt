@@ -1,0 +1,13 @@
+faster-whisper
+torch
+transformers
+Flask
+flask-cors
+youtube-transcript-api
+scikit-learn
+requests
+yt-dlp
+webvtt-py
+numpy
+gunicorn
+ffmpeg-python
